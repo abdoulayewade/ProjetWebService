@@ -1,0 +1,5 @@
+Spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gestion_pharmacie
+    username: postgres
+    password:

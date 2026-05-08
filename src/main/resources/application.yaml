@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: gestion-pharmacie
+
+  profiles:
+    active: ${DB_PROFILE},${APPRENANT_PROFILE},${email}
+
